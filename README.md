@@ -6,7 +6,7 @@
 
 The [Coq proof assistant](https://coq.inria.fr) provides a formal language to write mathematical definitions, executable algorithms, and theorems, together with an environment for semi-interactive development of machine-checked proofs.
 
-Contributions welcome! Read the [contribution guidelines](https://github.com/coq-community/awesome-coq/blob/master/CONTRIBUTING.md) ⭐ 396 | 🐛 11 | 📅 2026-06-05 first.
+Contributions welcome! Read the [contribution guidelines](https://github.com/coq-community/awesome-coq/blob/master/CONTRIBUTING.md) ⭐ 396 | 🐛 12 | 📅 2026-06-05 first.
 
 ## Contents
 
@@ -33,11 +33,11 @@ Contributions welcome! Read the [contribution guidelines](https://github.com/coq
 
 ### Frameworks
 
-* [Verdi](https://github.com/uwplse/verdi) ⭐ 631 | 🐛 5 | 🌐 Rocq Prover | 📅 2026-01-27 - Framework for formally verifying distributed systems implementations.
-* [Fiat](https://github.com/mit-plv/fiat) ⭐ 158 | 🐛 1 | 🌐 Rocq Prover | 📅 2026-11-14 - Mostly automated synthesis of correct-by-construction programs.
-* [ConCert](https://github.com/AU-COBRA/ConCert) ⭐ 128 | 🐛 9 | 🌐 Rocq Prover | 📅 2026-11-30 - Framework for smart contract testing and verification featuring a code extraction pipeline to several smart contract languages.
-* [SSProve](https://github.com/SSProve/ssprove) ⭐ 90 | 🐛 18 | 🌐 Rocq Prover | 📅 2026-11-30 - Framework for modular cryptographic proofs based on the Mathematical Components library.
-* [Hoare Type Theory](https://github.com/imdea-software/htt/) ⭐ 89 | 🐛 0 | 🌐 Rocq Prover | 📅 2026-08-26 - A shallow embedding of sequential separation logic formulated as a type theory.
+* [Verdi](https://github.com/uwplse/verdi) ⭐ 636 | 🐛 5 | 🌐 Rocq Prover | 📅 2026-01-27 - Framework for formally verifying distributed systems implementations.
+* [Fiat](https://github.com/mit-plv/fiat) ⭐ 159 | 🐛 1 | 🌐 Rocq Prover | 📅 2026-11-14 - Mostly automated synthesis of correct-by-construction programs.
+* [ConCert](https://github.com/AU-COBRA/ConCert) ⭐ 128 | 🐛 10 | 🌐 Rocq Prover | 📅 2026-12-07 - Framework for smart contract testing and verification featuring a code extraction pipeline to several smart contract languages.
+* [SSProve](https://github.com/SSProve/ssprove) ⭐ 91 | 🐛 16 | 🌐 Rocq Prover | 📅 2026-12-11 - Framework for modular cryptographic proofs based on the Mathematical Components library.
+* [Hoare Type Theory](https://github.com/imdea-software/htt/) ⭐ 89 | 🐛 0 | 🌐 Rocq Prover | 📅 2026-12-04 - A shallow embedding of sequential separation logic formulated as a type theory.
 * [CoqEAL](https://github.com/CoqEAL/CoqEAL) ⭐ 75 | 🐛 9 | 🌐 Rocq Prover | 📅 2026-11-20 - Framework to ease change of data representations in proofs.
 * [Q\*cert](https://github.com/querycert/qcert) ⭐ 61 | 🐛 32 | 🌐 Coq | 📅 2024-07-17 - Platform for implementing and verifying query compilers.
 * [FCF](https://github.com/adampetcher/fcf) ⭐ 59 | 🐛 7 | 🌐 Rocq Prover | 📅 2025-10-02 - Framework for proofs of cryptography.
@@ -49,41 +49,41 @@ Contributions welcome! Read the [contribution guidelines](https://github.com/coq
 
 ### User Interfaces
 
-* [jsCoq](https://github.com/jscoq/jscoq) ⭐ 547 | 🐛 79 | 🌐 TypeScript | 📅 2026-06-15 - Port of Coq to JavaScript, which enables running Coq projects in a browser.
-* [VsCoq](https://github.com/coq-community/vscoq) ⭐ 467 | 🐛 181 | 🌐 Rocq Prover | 📅 2026-12-01 - Language server and extension for the Visual Studio Code and VSCodium editors.
-* [VsCoq Legacy](https://github.com/coq-community/vscoq/tree/vscoq1) ⭐ 467 | 🐛 181 | 🌐 Rocq Prover | 📅 2026-12-01 - Backwards-compatible extension for the Visual Studio Code and VSCodium editors using Coq's legacy XML protocol.
-* [Company-Coq](https://github.com/cpitclaudel/company-coq) ⭐ 361 | 🐛 103 | 🌐 Emacs Lisp | 📅 2026-02-23 - IDE extensions for Proof General's Coq mode.
-* [Coqtail](https://github.com/whonore/Coqtail) ⭐ 329 | 🐛 39 | 🌐 Python | 📅 2026-11-07 - Interface for Coq based on the Vim text editor.
-* [Coq LSP](https://github.com/ejgallego/coq-lsp) ⭐ 212 | 🐛 153 | 🌐 OCaml | 📅 2026-11-25 - Language server and extension for the Visual Studio Code and VSCodium editors with custom document checking engine.
+* [jsCoq](https://github.com/jscoq/jscoq) ⭐ 546 | 🐛 80 | 🌐 TypeScript | 📅 2026-06-15 - Port of Coq to JavaScript, which enables running Coq projects in a browser.
+* [VsCoq](https://github.com/coq-community/vscoq) ⭐ 469 | 🐛 175 | 🌐 Rocq Prover | 📅 2026-12-31 - Language server and extension for the Visual Studio Code and VSCodium editors.
+* [VsCoq Legacy](https://github.com/coq-community/vscoq/tree/vscoq1) ⭐ 469 | 🐛 175 | 🌐 Rocq Prover | 📅 2026-12-31 - Backwards-compatible extension for the Visual Studio Code and VSCodium editors using Coq's legacy XML protocol.
+* [Company-Coq](https://github.com/cpitclaudel/company-coq) ⭐ 362 | 🐛 103 | 🌐 Emacs Lisp | 📅 2026-02-23 - IDE extensions for Proof General's Coq mode.
+* [Coqtail](https://github.com/whonore/Coqtail) ⭐ 331 | 🐛 42 | 🌐 Python | 📅 2026-11-07 - Interface for Coq based on the Vim text editor.
+* [Coq LSP](https://github.com/ejgallego/coq-lsp) ⭐ 216 | 🐛 156 | 🌐 OCaml | 📅 2026-12-09 - Language server and extension for the Visual Studio Code and VSCodium editors with custom document checking engine.
 * [Jupyter kernel for Coq](https://github.com/EugeneLoy/coq_jupyter) ⭐ 95 | 🐛 16 | 🌐 Python | 📅 2024-09-03 - Coq support for the Jupyter Notebook web environment.
 * [Waterproof editor](https://github.com/impermeable/waterproof) ⚠️ Archived - Educational environment for writing mathematical proofs in interactive notebooks.
 * [opam-switch-mode](https://github.com/ProofGeneral/opam-switch-mode) ⭐ 10 | 🐛 3 | 🌐 Emacs Lisp | 📅 2023-08-02 - IDE extension for Proof General to locally change or reset the opam switch from a menu or using a command.
-* [Tree Sitter Rocq](https://github.com/lamg/tree-sitter-rocq) ⭐ 5 | 🐛 0 | 🌐 Rocq Prover | 📅 2025-08-17 - Partial Rocq tree-sitter grammar useful for syntax highlighting in text editors like [Helix](https://github.com/helix-editor/helix) ⭐ 47,169 | 🐛 1,780 | 🌐 Rust | 📅 2026-11-30, but not recommended for full parsing of Rocq code.
+* [Tree Sitter Rocq](https://github.com/lamg/tree-sitter-rocq) ⭐ 5 | 🐛 0 | 🌐 Rocq Prover | 📅 2025-08-17 - Partial Rocq tree-sitter grammar useful for syntax highlighting in text editors like [Helix](https://github.com/helix-editor/helix) ⭐ 47,534 | 🐛 1,866 | 🌐 Rust | 📅 2026-11-30, but not recommended for full parsing of Rocq code.
 * [CoqIDE](https://coq.inria.fr/refman/practical-tools/coqide.html) - Standalone graphical tool for interacting with Coq.
 * [Proof General](https://proofgeneral.github.io) - Generic interface for proof assistants based on the extensible, customizable text editor Emacs.
 
 ### Libraries
 
-* [Interaction Trees](https://github.com/DeepSpec/InteractionTrees) ⭐ 266 | 🐛 29 | 🌐 Rocq Prover | 📅 2026-12-01 - Library for representing recursive and impure programs.
+* [Interaction Trees](https://github.com/DeepSpec/InteractionTrees) ⭐ 270 | 🐛 30 | 🌐 Rocq Prover | 📅 2026-12-28 - Library for representing recursive and impure programs.
 * [coq-haskell](https://github.com/jwiegley/coq-haskell) ⭐ 172 | 🐛 2 | 🌐 Coq | 📅 2023-10-15 - Library smoothing the transition to Coq for Haskell users.
-* [Formalised Undecidable Problems](https://github.com/uds-psl/coq-library-undecidability) ⭐ 145 | 🐛 19 | 🌐 Rocq Prover | 📅 2026-06-24 - Library of undecidable problems and reductions between them.
-* [ExtLib](https://github.com/coq-community/coq-ext-lib) ⭐ 136 | 🐛 20 | 🌐 Rocq Prover | 📅 2026-11-25 - Collection of theories and plugins that may be useful in other Coq developments.
+* [Formalised Undecidable Problems](https://github.com/uds-psl/coq-library-undecidability) ⭐ 146 | 🐛 19 | 🌐 Rocq Prover | 📅 2026-06-24 - Library of undecidable problems and reductions between them.
+* [ExtLib](https://github.com/coq-community/coq-ext-lib) ⭐ 137 | 🐛 20 | 🌐 Rocq Prover | 📅 2026-12-19 - Collection of theories and plugins that may be useful in other Coq developments.
 * [Metalib](https://github.com/plclub/metalib) ⭐ 81 | 🐛 4 | 🌐 Coq | 📅 2025-03-26 - Library for programming language metatheory using locally nameless variable binding representations.
-* [Relation Algebra](https://github.com/damien-pous/relation-algebra) ⭐ 53 | 🐛 2 | 🌐 Rocq Prover | 📅 2026-11-01 - Modular formalization of algebras with heterogeneous binary relations as models.
+* [Relation Algebra](https://github.com/damien-pous/relation-algebra) ⭐ 53 | 🐛 2 | 🌐 Rocq Prover | 📅 2026-12-23 - Modular formalization of algebras with heterogeneous binary relations as models.
 * [Coq record update](https://github.com/tchajed/coq-record-update) ⭐ 48 | 🐛 7 | 🌐 Rocq Prover | 📅 2026-11-22 - Library which provides a generic way to update Coq record fields.
-* [Regular Language Representations](https://github.com/coq-community/reglang) ⭐ 47 | 🐛 3 | 🌐 Rocq Prover | 📅 2026-03-03 - Translations between different definitions of regular languages, including regular expressions and automata.
+* [Regular Language Representations](https://github.com/coq-community/reglang) ⭐ 47 | 🐛 2 | 🌐 Rocq Prover | 📅 2026-12-09 - Translations between different definitions of regular languages, including regular expressions and automata.
 * [TLC](https://github.com/charguer/tlc) ⭐ 42 | 🐛 1 | 🌐 Rocq Prover | 📅 2026-01-20 - Non-constructive alternative to Coq's standard library.
 * [Algebra Tactics](https://github.com/math-comp/algebra-tactics) ⚠️ Archived - Ring and field tactics for Mathematical Components.
-* [CoLoR](https://github.com/fblanqui/color) ⭐ 37 | 🐛 0 | 🌐 Rocq Prover | 📅 2026-11-04 - Library on rewriting theory, lambda-calculus and termination, with sub-libraries on common data structures extending the Coq standard library.
-* [FCSL-PCM](https://github.com/imdea-software/fcsl-pcm) ⭐ 35 | 🐛 0 | 🌐 Rocq Prover | 📅 2026-08-06 - Formalization of partial commutative monoids as used in verification of pointer-manipulating programs.
-* [Simple IO](https://github.com/Lysxia/coq-simple-io) ⭐ 34 | 🐛 4 | 🌐 Rocq Prover | 📅 2026-11-25 - Input/output monad with user-definable primitive operations.
+* [CoLoR](https://github.com/fblanqui/color) ⭐ 38 | 🐛 0 | 🌐 Rocq Prover | 📅 2026-12-24 - Library on rewriting theory, lambda-calculus and termination, with sub-libraries on common data structures extending the Coq standard library.
+* [FCSL-PCM](https://github.com/imdea-software/fcsl-pcm) ⭐ 35 | 🐛 0 | 🌐 Rocq Prover | 📅 2026-12-04 - Formalization of partial commutative monoids as used in verification of pointer-manipulating programs.
+* [Simple IO](https://github.com/Lysxia/coq-simple-io) ⭐ 34 | 🐛 4 | 🌐 Rocq Prover | 📅 2026-12-16 - Input/output monad with user-definable primitive operations.
 * [Hahn](https://github.com/vafeiadis/hahn) ⭐ 31 | 🐛 7 | 🌐 Rocq Prover | 📅 2026-09-15 - Library for reasoning on lists and binary relations.
 * [Mczify](https://github.com/math-comp/mczify) ⭐ 31 | 🐛 5 | 🌐 Rocq Prover | 📅 2026-11-22 - Library enabling Micromega arithmetic solvers to work when using Mathematical Components number definitions.
 * [Bedrock Bit Vectors](https://github.com/mit-plv/bbv) ⚠️ Archived - Library for reasoning on fixed precision machine words.
 * [ALEA](https://github.com/coq-community/alea) ⭐ 26 | 🐛 2 | 🌐 Coq | 📅 2021-11-03 - Library for reasoning on randomized algorithms.
 * [Bignums](https://github.com/coq/bignums) ⭐ 26 | 🐛 2 | 🌐 Rocq Prover | 📅 2026-03-31 - Library of arbitrarily large numbers.
-* [LibHyps](https://github.com/Matafou/LibHyps) ⭐ 23 | 🐛 3 | 🌐 Rocq Prover | 📅 2026-04-13 - Library of Ltac tactics to manage and manipulate hypotheses in proofs.
-* [CertiGraph](https://github.com/Salamari/CertiGraph) ⭐ 21 | 🐛 5 | 🌐 Rocq Prover | 📅 2026-11-24 - Library for reasoning about directed graphs and their embedding in separation logic.
+* [LibHyps](https://github.com/Matafou/LibHyps) ⭐ 25 | 🐛 2 | 🌐 Rocq Prover | 📅 2026-12-07 - Library of Ltac tactics to manage and manipulate hypotheses in proofs.
+* [CertiGraph](https://github.com/Salamari/CertiGraph) ⭐ 22 | 🐛 5 | 🌐 Rocq Prover | 📅 2026-12-17 - Library for reasoning about directed graphs and their embedding in separation logic.
 * [MathComp Extra](https://github.com/thery/mathcomp-extra) ⭐ 5 | 🐛 1 | 🌐 Rocq Prover | 📅 2026-11-25 - Extra material for the Mathematical Components library, including the AKS primality test and RSA encryption and decryption.
 * [Coq-Kruskal](https://github.com/DmxLarchey/Coq-Kruskal) ⭐ 0 | 🐛 0 | 📅 2024-12-06 - Collection of libraries related to rose trees and Kruskal's tree theorem.
 * [CoqInterval](https://gitlab.inria.fr/coqinterval/interval/) - Tactics for performing proofs of inequalities on expressions of real numbers.
@@ -93,9 +93,9 @@ Contributions welcome! Read the [contribution guidelines](https://github.com/coq
 
 ### Package and Build Management
 
-* [Coq Platform](https://github.com/coq/platform) ⭐ 253 | 🐛 58 | 🌐 Shell | 📅 2026-12-01 - Curated collection of packages to support Coq use in industry, education, and research.
-* [Coq Nix Toolbox](https://github.com/coq-community/coq-nix-toolbox) ⭐ 59 | 🐛 40 | 🌐 Nix | 📅 2026-12-02 - Nix helper scripts to automate local builds and continuous integration for Coq.
-* [Docker-Coq](https://github.com/coq-community/docker-coq) ⭐ 40 | 🐛 7 | 🌐 Shell | 📅 2025-05-13 - Docker images for many versions of Coq.
+* [Coq Platform](https://github.com/coq/platform) ⭐ 255 | 🐛 49 | 🌐 Shell | 📅 2026-12-18 - Curated collection of packages to support Coq use in industry, education, and research.
+* [Coq Nix Toolbox](https://github.com/coq-community/coq-nix-toolbox) ⭐ 59 | 🐛 41 | 🌐 Nix | 📅 2026-12-18 - Nix helper scripts to automate local builds and continuous integration for Coq.
+* [Docker-Coq](https://github.com/coq-community/docker-coq) ⭐ 40 | 🐛 8 | 🌐 Shell | 📅 2026-12-18 - Docker images for many versions of Coq.
 * [coq-community Templates](https://github.com/coq-community/templates) ⭐ 18 | 🐛 26 | 🌐 Mustache | 📅 2026-03-19 - Templates for generating configuration files for Coq projects.
 * [Docker-MathComp](https://github.com/math-comp/docker-mathcomp) ⭐ 6 | 🐛 5 | 🌐 Dockerfile | 📅 2026-08-20 - Docker images for many combinations of versions of Coq and the Mathematical Components library.
 * [coq\_makefile](https://coq.inria.fr/refman/practical-tools/utilities.html) - Build tool distributed with Coq and based on generating a makefile.
@@ -109,19 +109,19 @@ Contributions welcome! Read the [contribution guidelines](https://github.com/coq
 
 ### Plugins
 
-* [MetaCoq](https://github.com/MetaCoq/metacoq) ⭐ 573 | 🐛 102 | 🌐 Rocq Prover | 📅 2026-12-01 - Project formalizing Coq in Coq and providing tools for manipulating Coq terms and developing certified plugins.
-* [QuickChick](https://github.com/QuickChick/QuickChick) ⭐ 300 | 🐛 99 | 🌐 Rocq Prover | 📅 2026-11-30 - Plugin for randomized property-based testing.
-* [CoqHammer](https://github.com/lukaszcz/coqhammer) ⭐ 249 | 🐛 10 | 🌐 OCaml | 📅 2026-11-20 - General-purpose automated reasoning hammer tool that combines learning from previous proofs with the translation of problems to automated provers and the reconstruction of found proofs.
-* [Equations](https://github.com/mattam82/Coq-Equations) ⭐ 239 | 🐛 94 | 🌐 Rocq Prover | 📅 2026-11-30 - Function definition package for Coq.
-* [Coq-Elpi](https://github.com/LPCIC/coq-elpi) ⭐ 200 | 🐛 140 | 🌐 OCaml | 📅 2026-12-02 - Extension framework based on λProlog providing an extensive API to implement commands and tactics.
-* [SMTCoq](https://github.com/smtcoq/smtcoq) ⭐ 171 | 🐛 35 | 🌐 OCaml | 📅 2026-12-01 - Tool that checks proof witnesses coming from external SAT and SMT solvers.
-* [Hierarchy Builder](https://github.com/math-comp/hierarchy-builder) ⭐ 104 | 🐛 130 | 🌐 Rocq Prover | 📅 2026-11-23 - Collection of commands for declaring Coq hierarchies based on packed classes.
+* [MetaCoq](https://github.com/MetaCoq/metacoq) ⭐ 580 | 🐛 87 | 🌐 Rocq Prover | 📅 2026-12-22 - Project formalizing Coq in Coq and providing tools for manipulating Coq terms and developing certified plugins.
+* [QuickChick](https://github.com/QuickChick/QuickChick) ⭐ 306 | 🐛 94 | 🌐 Rocq Prover | 📅 2026-12-13 - Plugin for randomized property-based testing.
+* [CoqHammer](https://github.com/lukaszcz/coqhammer) ⭐ 251 | 🐛 8 | 🌐 OCaml | 📅 2026-12-25 - General-purpose automated reasoning hammer tool that combines learning from previous proofs with the translation of problems to automated provers and the reconstruction of found proofs.
+* [Equations](https://github.com/mattam82/Coq-Equations) ⭐ 241 | 🐛 95 | 🌐 Rocq Prover | 📅 2026-12-18 - Function definition package for Coq.
+* [Coq-Elpi](https://github.com/LPCIC/coq-elpi) ⭐ 204 | 🐛 139 | 🌐 Rocq Prover | 📅 2026-12-28 - Extension framework based on λProlog providing an extensive API to implement commands and tactics.
+* [SMTCoq](https://github.com/smtcoq/smtcoq) ⭐ 171 | 🐛 36 | 🌐 OCaml | 📅 2026-12-25 - Tool that checks proof witnesses coming from external SAT and SMT solvers.
+* [Hierarchy Builder](https://github.com/math-comp/hierarchy-builder) ⭐ 104 | 🐛 137 | 🌐 Rocq Prover | 📅 2026-12-10 - Collection of commands for declaring Coq hierarchies based on packed classes.
+* [Mtac2](https://github.com/Mtac2/Mtac2) ⭐ 60 | 🐛 71 | 🌐 Rocq Prover | 📅 2026-12-18 - Plugin adding typed tactics for backward reasoning.
 * [Unicoq](https://github.com/unicoq/unicoq) ⭐ 60 | 🐛 7 | 🌐 OCaml | 📅 2026-11-17 - Plugin that replaces the existing unification algorithm with an enhanced one.
-* [Mtac2](https://github.com/Mtac2/Mtac2) ⭐ 58 | 🐛 72 | 🌐 Rocq Prover | 📅 2026-11-30 - Plugin adding typed tactics for backward reasoning.
-* [Waterproof proof language](https://github.com/impermeable/coq-waterproof) ⭐ 54 | 🐛 28 | 🌐 Rocq Prover | 📅 2026-11-30 - Plugin providing a language for writing proof scripts in a style that resembles non-mechanized mathematical proof.
-* [Paramcoq](https://github.com/coq-community/paramcoq) ⭐ 45 | 🐛 11 | 🌐 OCaml | 📅 2026-11-30 - Plugin to generate parametricity translations of Coq terms.
-* [AAC Tactics](https://github.com/coq-community/aac-tactics) ⭐ 36 | 🐛 9 | 🌐 OCaml | 📅 2026-11-21 - Tactics for rewriting universally quantified equations, modulo associativity and commutativity of some operator.
-* [Coinduction](https://github.com/damien-pous/coinduction) ⭐ 30 | 🐛 2 | 🌐 Rocq Prover | 📅 2026-11-02 - Plugin for doing proofs by enhanced coinduction.
+* [Waterproof proof language](https://github.com/impermeable/coq-waterproof) ⭐ 54 | 🐛 28 | 🌐 Rocq Prover | 📅 2026-12-16 - Plugin providing a language for writing proof scripts in a style that resembles non-mechanized mathematical proof.
+* [Paramcoq](https://github.com/coq-community/paramcoq) ⭐ 45 | 🐛 10 | 🌐 OCaml | 📅 2026-12-02 - Plugin to generate parametricity translations of Coq terms.
+* [AAC Tactics](https://github.com/coq-community/aac-tactics) ⭐ 36 | 🐛 8 | 🌐 OCaml | 📅 2026-12-25 - Tactics for rewriting universally quantified equations, modulo associativity and commutativity of some operator.
+* [Coinduction](https://github.com/damien-pous/coinduction) ⭐ 32 | 🐛 1 | 🌐 Rocq Prover | 📅 2026-12-24 - Plugin for doing proofs by enhanced coinduction.
 * [Gappa](https://gitlab.inria.fr/gappa/coq) - Tactic for discharging goals about floating-point arithmetic and round-off errors.
 * [Itauto](https://gitlab.inria.fr/fbesson/itauto) - SMT-like tactics for combined propositional reasoning about function symbols, constructors, and arithmetic.
 * [Ltac2](https://coq.inria.fr/refman/proof-engine/ltac2.html) - Experimental typed tactic language similar to Coq's classic Ltac language.
@@ -130,7 +130,7 @@ Contributions welcome! Read the [contribution guidelines](https://github.com/coq
 ### Puzzles and Games
 
 * [Name the Biggest Number](https://github.com/codyroux/name-the-biggest-number) ⭐ 69 | 🐛 0 | 🌐 Coq | 📅 2022-09-13 - Repository for submitting proven contenders for the title of biggest number in Coq.
-* [Hanoi](https://github.com/thery/hanoi) ⭐ 26 | 🐛 0 | 🌐 Rocq Prover | 📅 2026-10-28 - The Tower of Hanoi puzzle in Coq, including generalizations and theorems about configurations.
+* [Hanoi](https://github.com/thery/hanoi) ⭐ 27 | 🐛 0 | 🌐 Rocq Prover | 📅 2026-12-15 - The Tower of Hanoi puzzle in Coq, including generalizations and theorems about configurations.
 * [Coqoban](https://github.com/coq-community/coqoban) ⭐ 25 | 🐛 1 | 🌐 Coq | 📅 2025-01-03 - Coq implementation of Sokoban, the Japanese warehouse keepers' game.
 * [T2048](https://github.com/thery/T2048) ⭐ 22 | 🐛 0 | 🌐 Rocq Prover | 📅 2026-10-24 - Coq version of the 2048 sliding tile game.
 * [Sudoku](https://github.com/coq-community/sudoku) ⭐ 20 | 🐛 0 | 🌐 Coq | 📅 2022-11-14 - Formalization and solver of the Sudoku number-placement puzzle in Coq.
@@ -139,71 +139,71 @@ Contributions welcome! Read the [contribution guidelines](https://github.com/coq
 
 ### Tools
 
-* [Sail](https://github.com/rems-project/sail) ⭐ 987 | 🐛 336 | 🌐 Sail | 📅 2026-12-01 - Tool for specifying instruction set architecture (ISA) semantics of processors and generating Coq definitions.
+* [Sail](https://github.com/rems-project/sail) ⭐ 1,013 | 🐛 353 | 🌐 Sail | 📅 2027-01-01 - Tool for specifying instruction set architecture (ISA) semantics of processors and generating Coq definitions.
 * [Cosette](https://github.com/uwdb/Cosette) ⭐ 688 | 🐛 27 | 🌐 Lean | 📅 2024-12-18 - Automated solver for reasoning about SQL query equivalences.
-* [Ott](https://github.com/ott-lang/ott) ⭐ 430 | 🐛 44 | 🌐 OCaml | 📅 2026-09-16 - Tool for writing definitions of programming languages and calculi that can be translated to Coq.
+* [Ott](https://github.com/ott-lang/ott) ⭐ 433 | 🐛 44 | 🌐 OCaml | 📅 2026-09-16 - Tool for writing definitions of programming languages and calculi that can be translated to Coq.
 * [Alectryon](https://github.com/cpitclaudel/alectryon) ⭐ 332 | 🐛 18 | 🌐 HTML | 📅 2026-06-02 - Collection of tools for writing technical documents that mix Coq code and prose.
-* [CoqOfOCaml](https://github.com/clarus/coq-of-ocaml) ⭐ 283 | 🐛 17 | 🌐 OCaml | 📅 2026-05-18 - Tool for generating idiomatic Coq from OCaml code.
+* [CoqOfOCaml](https://github.com/clarus/coq-of-ocaml) ⭐ 286 | 🐛 17 | 🌐 OCaml | 📅 2026-05-18 - Tool for generating idiomatic Coq from OCaml code.
 * [SerAPI](https://github.com/ejgallego/coq-serapi) ⭐ 136 | 🐛 3 | 🌐 Coq | 📅 2025-11-27 - Tools and OCaml library for (de)serialization of Coq code to and from JSON and S-expressions.
-* [coq-dpdgraph](https://github.com/coq-community/coq-dpdgraph) ⭐ 103 | 🐛 29 | 🌐 OCaml | 📅 2026-10-27 - Tool for building dependency graphs between Coq objects.
-* [hs-to-coq](https://github.com/plclub/hs-to-coq) ⭐ 96 | 🐛 63 | 🌐 Rocq Prover | 📅 2026-11-25 - Converter from Haskell code to equivalent Coq code.
+* [coq-dpdgraph](https://github.com/coq-community/coq-dpdgraph) ⭐ 103 | 🐛 28 | 🌐 OCaml | 📅 2026-10-27 - Tool for building dependency graphs between Coq objects.
+* [hs-to-coq](https://github.com/plclub/hs-to-coq) ⭐ 100 | 🐛 72 | 🌐 Rocq Prover | 📅 2026-12-29 - Converter from Haskell code to equivalent Coq code.
 * [PyCoq](https://github.com/ejgallego/pycoq) ⭐ 57 | 🐛 25 | 🌐 OCaml | 📅 2022-01-10 - Set of bindings and libraries for interacting with Coq from inside Python 3.
-* [coq-tools](https://github.com/JasonGross/coq-tools) ⭐ 48 | 🐛 60 | 🌐 Python | 📅 2026-11-09 - Scripts for manipulating Coq developments.
-  * [`find-bug.py`](https://github.com/JasonGross/coq-tools/blob/master/find-bug.py) ⭐ 48 | 🐛 60 | 🌐 Python | 📅 2026-11-09 - Automatically minimizes source files producing an error, creating small test cases for Coq bugs.
-  * [`absolutize-imports.py`](https://github.com/JasonGross/coq-tools/blob/master/absolutize-imports.py) ⭐ 48 | 🐛 60 | 🌐 Python | 📅 2026-11-09 - Processes source files to make loading of dependencies robust against shadowing of file names.
-  * [`inline-imports.py`](https://github.com/JasonGross/coq-tools/blob/master/inline-imports.py) ⭐ 48 | 🐛 60 | 🌐 Python | 📅 2026-11-09 - Creates stand-alone source files from developments by inlining the loading of all dependencies.
-  * [`minimize-requires.py`](https://github.com/JasonGross/coq-tools/blob/master/minimize-requires.py) ⭐ 48 | 🐛 60 | 🌐 Python | 📅 2026-11-09 - Removes loading of unused dependencies.
-  * [`move-requires.py`](https://github.com/JasonGross/coq-tools/blob/master/move-requires.py) ⭐ 48 | 🐛 60 | 🌐 Python | 📅 2026-11-09 - Moves all dependency loading statements to the top of source files.
-  * [`move-vernaculars.py`](https://github.com/JasonGross/coq-tools/blob/master/move-vernaculars.py) ⭐ 48 | 🐛 60 | 🌐 Python | 📅 2026-11-09 - Lifts many vernacular commands and inner lemmas out of proof script blocks.
-  * [`proof-using-helper.py`](https://github.com/JasonGross/coq-tools/blob/master/proof-using-helper.py) ⭐ 48 | 🐛 60 | 🌐 Python | 📅 2026-11-09 - Modifies source files to include proof annotations for faster parallel proving.
-* [lngen](https://github.com/plclub/lngen) ⭐ 34 | 🐛 0 | 🌐 Haskell | 📅 2024-10-22 - Tool for generating locally nameless Coq definitions and proofs.
+* [coq-tools](https://github.com/JasonGross/coq-tools) ⭐ 48 | 🐛 60 | 🌐 Python | 📅 2026-12-28 - Scripts for manipulating Coq developments.
+  * [`find-bug.py`](https://github.com/JasonGross/coq-tools/blob/master/find-bug.py) ⭐ 48 | 🐛 60 | 🌐 Python | 📅 2026-12-28 - Automatically minimizes source files producing an error, creating small test cases for Coq bugs.
+  * [`absolutize-imports.py`](https://github.com/JasonGross/coq-tools/blob/master/absolutize-imports.py) ⭐ 48 | 🐛 60 | 🌐 Python | 📅 2026-12-28 - Processes source files to make loading of dependencies robust against shadowing of file names.
+  * [`inline-imports.py`](https://github.com/JasonGross/coq-tools/blob/master/inline-imports.py) ⭐ 48 | 🐛 60 | 🌐 Python | 📅 2026-12-28 - Creates stand-alone source files from developments by inlining the loading of all dependencies.
+  * [`minimize-requires.py`](https://github.com/JasonGross/coq-tools/blob/master/minimize-requires.py) ⭐ 48 | 🐛 60 | 🌐 Python | 📅 2026-12-28 - Removes loading of unused dependencies.
+  * [`move-requires.py`](https://github.com/JasonGross/coq-tools/blob/master/move-requires.py) ⭐ 48 | 🐛 60 | 🌐 Python | 📅 2026-12-28 - Moves all dependency loading statements to the top of source files.
+  * [`move-vernaculars.py`](https://github.com/JasonGross/coq-tools/blob/master/move-vernaculars.py) ⭐ 48 | 🐛 60 | 🌐 Python | 📅 2026-12-28 - Lifts many vernacular commands and inner lemmas out of proof script blocks.
+  * [`proof-using-helper.py`](https://github.com/JasonGross/coq-tools/blob/master/proof-using-helper.py) ⭐ 48 | 🐛 60 | 🌐 Python | 📅 2026-12-28 - Modifies source files to include proof annotations for faster parallel proving.
+* [lngen](https://github.com/plclub/lngen) ⭐ 35 | 🐛 0 | 🌐 Haskell | 📅 2024-10-22 - Tool for generating locally nameless Coq definitions and proofs.
 * [coq2html](https://github.com/xavierleroy/coq2html) ⭐ 31 | 🐛 1 | 🌐 OCaml | 📅 2026-06-15 - Alternative HTML documentation generator for Coq.
 * [mCoq](https://github.com/EngineeringSoftware/mcoq) ⭐ 31 | 🐛 4 | 🌐 Java | 📅 2020-10-13 - Mutation analysis tool for Coq projects.
-* [Autosubst-ocaml](https://github.com/uds-psl/autosubst-ocaml) ⭐ 22 | 🐛 8 | 🌐 Coq | 📅 2026-10-19 - Tool that generates Coq code for handling binders in syntax, such as for renaming and substitutions.
+* [Autosubst-ocaml](https://github.com/uds-psl/autosubst-ocaml) ⭐ 22 | 🐛 9 | 🌐 Coq | 📅 2026-10-19 - Tool that generates Coq code for handling binders in syntax, such as for renaming and substitutions.
 * [Roosterize](https://github.com/EngineeringSoftware/roosterize) ⭐ 22 | 🐛 2 | 🌐 Python | 📅 2022-09-06 - Tool for suggesting lemma names in Coq projects.
-* [Trakt](https://github.com/ecranceMERCE/trakt) ⭐ 18 | 🐛 2 | 🌐 Prolog | 📅 2026-12-01 - Generic goal preprocessing tool for proof automation tactics.
+* [Trakt](https://github.com/ecranceMERCE/trakt) ⭐ 18 | 🐛 3 | 🌐 Prolog | 📅 2026-12-18 - Generic goal preprocessing tool for proof automation tactics.
 * [coq-scripts](https://github.com/JasonGross/coq-scripts) ⭐ 9 | 🐛 0 | 🌐 Rocq Prover | 📅 2026-08-19 - Scripts for dealing with Coq files, including tabulating proof times.
-* [Rocqnavi](https://github.com/affeldt-aist/rocqnavi) ⭐ 6 | 🐛 10 | 🌐 OCaml | 📅 2026-12-02 - Fork of coq2html that adds indexes, clickable notations, Markdown and LaTeX formatting in comments, and more.
+* [Rocqnavi](https://github.com/affeldt-aist/rocqnavi) ⭐ 6 | 🐛 13 | 🌐 OCaml | 📅 2026-12-16 - Fork of coq2html that adds indexes, clickable notations, Markdown and LaTeX formatting in comments, and more.
 * [CFML](https://gitlab.inria.fr/charguer/cfml2) - Tool for proving properties of OCaml programs in separation logic.
 * [coqdoc](https://coq.inria.fr/refman/using/tools/coqdoc.html) - Standard documentation tool that generates LaTeX or HTML files from Coq code.
 * [Menhir](http://gallium.inria.fr/~fpottier/menhir/) - Parser generator that can output Coq code for verified parsers.
 
 ### Type Theory and Mathematics
 
-* [Homotopy Type Theory](https://github.com/HoTT/Coq-HoTT) ⭐ 1,407 | 🐛 138 | 🌐 Rocq Prover | 📅 2026-11-19 - Development of homotopy-theoretic ideas.
-* [UniMath](https://github.com/UniMath/UniMath) ⭐ 1,022 | 🐛 150 | 🌐 Rocq Prover | 📅 2026-12-02 - Library which aims to formalize a substantial body of mathematics using the univalent point of view.
-* [Category Theory in Coq](https://github.com/jwiegley/category-theory) ⭐ 817 | 🐛 591 | 🌐 Rocq Prover | 📅 2026-12-02 - Axiom-free formalization of category theory.
-* [Four Color Theorem](https://github.com/coq-community/fourcolor) ⭐ 255 | 🐛 3 | 🌐 Rocq Prover | 📅 2026-08-20 - Formal proof of the Four Color Theorem, a landmark result of graph theory.
-* [Analysis](https://github.com/math-comp/analysis) ⭐ 251 | 🐛 172 | 🌐 Rocq Prover | 📅 2026-12-01 - Library for classical real analysis compatible with Mathematical Components.
-* [GeoCoq](https://github.com/GeoCoq/GeoCoq) ⭐ 210 | 🐛 5 | 🌐 Rocq Prover | 📅 2026-10-18 - Formalization of geometry based on Tarski's axiom system.
+* [Homotopy Type Theory](https://github.com/HoTT/Coq-HoTT) ⭐ 1,415 | 🐛 132 | 🌐 Rocq Prover | 📅 2026-12-30 - Development of homotopy-theoretic ideas.
+* [UniMath](https://github.com/UniMath/UniMath) ⭐ 1,026 | 🐛 151 | 🌐 Rocq Prover | 📅 2026-12-11 - Library which aims to formalize a substantial body of mathematics using the univalent point of view.
+* [Category Theory in Coq](https://github.com/jwiegley/category-theory) ⭐ 819 | 🐛 1,211 | 🌐 Rocq Prover | 📅 2027-01-01 - Axiom-free formalization of category theory.
+* [Four Color Theorem](https://github.com/coq-community/fourcolor) ⭐ 254 | 🐛 3 | 🌐 Rocq Prover | 📅 2026-08-20 - Formal proof of the Four Color Theorem, a landmark result of graph theory.
+* [Analysis](https://github.com/math-comp/analysis) ⭐ 250 | 🐛 174 | 🌐 Rocq Prover | 📅 2026-12-31 - Library for classical real analysis compatible with Mathematical Components.
+* [GeoCoq](https://github.com/GeoCoq/GeoCoq) ⭐ 212 | 🐛 3 | 🌐 Rocq Prover | 📅 2026-12-25 - Formalization of geometry based on Tarski's axiom system.
 * [Math Classes](https://github.com/coq-community/math-classes) ⭐ 167 | 🐛 12 | 🌐 Rocq Prover | 📅 2026-11-18 - Abstract interfaces for mathematical structures based on type classes.
-* [CoRN](https://github.com/coq-community/corn) ⭐ 118 | 🐛 9 | 🌐 Rocq Prover | 📅 2026-11-12 - Library of constructive real analysis and algebra.
-* [Monae](https://github.com/affeldt-aist/monae) ⭐ 79 | 🐛 27 | 🌐 Rocq Prover | 📅 2026-12-02 - Monadic effects and equational reasoning.
-* [Infotheo](https://github.com/affeldt-aist/infotheo) ⭐ 76 | 🐛 24 | 🌐 Rocq Prover | 📅 2026-11-30 - Formalization of information theory and linear error-correcting codes.
-* [Finmap](https://github.com/math-comp/finmap) ⭐ 52 | 🐛 16 | 🌐 Rocq Prover | 📅 2026-11-24 - Extension of Mathematical Components with finite maps, sets, and multisets.
-* [Graph Theory](https://github.com/coq-community/graph-theory) ⭐ 46 | 🐛 3 | 🌐 Rocq Prover | 📅 2026-11-25 - Formalized graph theory results.
-* [CoqPrime](https://github.com/thery/coqprime) ⭐ 45 | 🐛 1 | 🌐 Rocq Prover | 📅 2026-11-19 - Library for certifying primality using Pocklington and Elliptic Curve certificates.
+* [CoRN](https://github.com/coq-community/corn) ⭐ 119 | 🐛 9 | 🌐 Rocq Prover | 📅 2026-12-03 - Library of constructive real analysis and algebra.
+* [Monae](https://github.com/affeldt-aist/monae) ⭐ 79 | 🐛 26 | 🌐 Rocq Prover | 📅 2026-12-22 - Monadic effects and equational reasoning.
+* [Infotheo](https://github.com/affeldt-aist/infotheo) ⭐ 76 | 🐛 24 | 🌐 Rocq Prover | 📅 2026-12-03 - Formalization of information theory and linear error-correcting codes.
+* [Finmap](https://github.com/math-comp/finmap) ⭐ 52 | 🐛 17 | 🌐 Rocq Prover | 📅 2026-12-28 - Extension of Mathematical Components with finite maps, sets, and multisets.
+* [Graph Theory](https://github.com/coq-community/graph-theory) ⭐ 46 | 🐛 3 | 🌐 Rocq Prover | 📅 2026-12-22 - Formalized graph theory results.
+* [CoqPrime](https://github.com/thery/coqprime) ⭐ 45 | 🐛 0 | 🌐 Rocq Prover | 📅 2026-11-19 - Library for certifying primality using Pocklington and Elliptic Curve certificates.
 * [Odd Order Theorem](https://github.com/math-comp/odd-order) ⭐ 37 | 🐛 4 | 🌐 Rocq Prover | 📅 2026-11-27 - Formal proof of the Odd Order Theorem, a landmark result of finite group theory.
-* [Gaia](https://github.com/coq-community/gaia) ⭐ 30 | 🐛 1 | 🌐 Rocq Prover | 📅 2026-11-20 - Implementation of books from Bourbaki's Elements of Mathematics, including set theory and number theory.
+* [Gaia](https://github.com/coq-community/gaia) ⭐ 31 | 🐛 1 | 🌐 Rocq Prover | 📅 2026-12-10 - Implementation of books from Bourbaki's Elements of Mathematics, including set theory and number theory.
 * [Coqtail Math](https://github.com/coq-community/coqtail-math) ⭐ 16 | 🐛 0 | 🌐 Rocq Prover | 📅 2026-04-13 - Library of mathematical results ranging from arithmetic to real and complex analysis.
-* [Completeness and Decidability of Modal Logic Calculi](https://github.com/coq-community/comp-dec-modal) ⭐ 13 | 🐛 1 | 🌐 Coq | 📅 2024-08-11 - Soundness, completeness, and decidability for the logics K, K\*, CTL, and PDL.
+* [Completeness and Decidability of Modal Logic Calculi](https://github.com/coq-community/comp-dec-modal) ⭐ 12 | 🐛 1 | 🌐 Coq | 📅 2024-08-11 - Soundness, completeness, and decidability for the logics K, K\*, CTL, and PDL.
 * [Puiseuxth](https://github.com/roglo/puiseuxth) ⭐ 4 | 🐛 1 | 🌐 Rocq Prover | 📅 2026-10-13 - Proof of Puiseux's theorem and computation of roots of polynomials of Puiseux's series.
 * [Coquelicot](https://gitlab.inria.fr/coquelicot/coquelicot) - Formalization of classical real analysis compatible with the standard library and focusing on usability.
 * [Mathematical Components](http://math-comp.github.io) - Formalization of mathematical theories, focusing in particular on group theory.
 
 ### Verified Software
 
-* [Fiat-Crypto](https://github.com/mit-plv/fiat-crypto) ⭐ 853 | 🐛 218 | 🌐 Rocq Prover | 📅 2026-11-30 - Cryptographic primitive code generation.
-* [Jasmin](https://github.com/jasmin-lang/jasmin) ⭐ 397 | 🐛 154 | 🌐 Rocq Prover | 📅 2026-12-02 - Formalized language and verified compiler for high-assurance and high-speed cryptography.
-* [JSCert](https://github.com/jscert/jscert) ⭐ 208 | 🐛 8 | 🌐 Coq | 📅 2024-02-05 - Coq specification of ECMAScript 5 (JavaScript) with verified reference interpreter.
-* [Verdi Raft](https://github.com/uwplse/verdi-raft) ⭐ 204 | 🐛 15 | 🌐 Coq | 📅 2023-12-08 - Implementation of the Raft distributed consensus protocol, verified in Coq using the Verdi framework.
-* [CertiCoq](https://github.com/CertiCoq/certicoq) ⭐ 188 | 🐛 25 | 🌐 Rocq Prover | 📅 2026-12-01 - Verified compiler from Gallina, the internal language of Coq, down to CompCert's Clight language.
-* [WasmCert-Coq](https://github.com/WasmCert/WasmCert-Coq/) ⭐ 131 | 🐛 9 | 🌐 Rocq Prover | 📅 2026-11-28 - Formalization in Coq of the WebAssembly (aka Wasm) 1.0 specification.
+* [Fiat-Crypto](https://github.com/mit-plv/fiat-crypto) ⭐ 861 | 🐛 229 | 🌐 Rocq Prover | 📅 2027-01-01 - Cryptographic primitive code generation.
+* [Jasmin](https://github.com/jasmin-lang/jasmin) ⭐ 404 | 🐛 159 | 🌐 Rocq Prover | 📅 2026-12-21 - Formalized language and verified compiler for high-assurance and high-speed cryptography.
+* [CertiCoq](https://github.com/CertiCoq/certicoq) ⭐ 218 | 🐛 24 | 🌐 Rocq Prover | 📅 2026-12-31 - Verified compiler from Gallina, the internal language of Coq, down to CompCert's Clight language.
+* [JSCert](https://github.com/jscert/jscert) ⭐ 209 | 🐛 8 | 🌐 Coq | 📅 2024-02-05 - Coq specification of ECMAScript 5 (JavaScript) with verified reference interpreter.
+* [Verdi Raft](https://github.com/uwplse/verdi-raft) ⭐ 203 | 🐛 15 | 🌐 Coq | 📅 2023-12-08 - Implementation of the Raft distributed consensus protocol, verified in Coq using the Verdi framework.
+* [WasmCert-Coq](https://github.com/WasmCert/WasmCert-Coq/) ⭐ 137 | 🐛 7 | 🌐 Rocq Prover | 📅 2026-12-18 - Formalization in Coq of the WebAssembly (aka Wasm) 1.0 specification.
 * [Ceramist](https://github.com/certichain/ceramist) ⭐ 129 | 🐛 0 | 🌐 Coq | 📅 2020-04-13 - Verified hash-based approximate membership structures such as Bloom filters.
-* [RISC-V Specification in Coq](https://github.com/mit-plv/riscv-coq) ⭐ 123 | 🐛 14 | 🌐 Rocq Prover | 📅 2026-11-13 - Definition of the RISC-V processor instruction set architecture and extensions.
+* [RISC-V Specification in Coq](https://github.com/mit-plv/riscv-coq) ⭐ 124 | 🐛 14 | 🌐 Rocq Prover | 📅 2026-12-15 - Definition of the RISC-V processor instruction set architecture and extensions.
 * [Functional Algorithms Verified in SSReflect](https://github.com/clayrat/fav-ssr) ⭐ 50 | 🐛 14 | 🌐 Rocq Prover | 📅 2025-10-08 - Purely functional verified implementations of algorithms for searching, sorting, and other fundamental problems.
-* [Stable sort algorithms in Coq](https://github.com/pi8027/stablesort) ⭐ 27 | 🐛 0 | 🌐 Rocq Prover | 📅 2026-10-24 - Generic and modular proofs of correctness, including stability, of mergesort functions.
-* [Tarjan and Kosaraju](https://github.com/math-comp/tarjan) ⭐ 19 | 🐛 0 | 🌐 Rocq Prover | 📅 2026-07-17 - Verified implementations of algorithms for topological sorting and finding strongly connected components in finite graphs.
+* [Stable sort algorithms in Coq](https://github.com/pi8027/stablesort) ⭐ 28 | 🐛 0 | 🌐 Rocq Prover | 📅 2026-10-24 - Generic and modular proofs of correctness, including stability, of mergesort functions.
+* [Tarjan and Kosaraju](https://github.com/math-comp/tarjan) ⭐ 20 | 🐛 0 | 🌐 Rocq Prover | 📅 2026-12-09 - Verified implementations of algorithms for topological sorting and finding strongly connected components in finite graphs.
 * [CompCert](http://compcert.inria.fr) - High-assurance compiler for almost all of the C language (ISO C99), generating efficient code for the PowerPC, ARM, RISC-V and x86 processors.
 * [Incremental Cycles](https://gitlab.inria.fr/agueneau/incremental-cycles) - Verified OCaml implementation of an algorithm for incremental cycle detection in graphs.
 * [lambda-rust](https://gitlab.mpi-sws.org/iris/lambda-rust) - Formal model of a Rust core language and type system, a logical relation for the type system, and safety proofs for some Rust libraries.
@@ -214,8 +214,8 @@ Contributions welcome! Read the [contribution guidelines](https://github.com/coq
 
 ### Community
 
-* [Official Coq wiki](https://github.com/coq/coq/wiki) ⭐ 5,689 | 🐛 2,014 | 🌐 OCaml | 📅 2026-12-02
-* [Mathematical Components wiki](https://github.com/math-comp/math-comp/wiki) ⭐ 713 | 🐛 190 | 🌐 Rocq Prover | 📅 2026-12-02
+* [Official Coq wiki](https://github.com/coq/coq/wiki) ⭐ 5,738 | 🐛 1,998 | 🌐 OCaml | 📅 2026-12-24
+* [Mathematical Components wiki](https://github.com/math-comp/math-comp/wiki) ⭐ 713 | 🐛 189 | 🌐 Rocq Prover | 📅 2026-12-21
 * [Coq-community package maintenance project](https://github.com/coq-community/manifesto) ⭐ 74 | 🐛 40 | 📅 2025-03-31
 * [100 famous theorems proved using Coq](https://github.com/coq-community/coq-100-theorems) ⭐ 63 | 🐛 4 | 🌐 HTML | 📅 2025-11-26
 * [Official Coq website](https://coq.inria.fr)
@@ -248,8 +248,8 @@ Contributions welcome! Read the [contribution guidelines](https://github.com/coq
 
 ### Books
 
-* [Modeling and Proving in Computational Type Theory](https://github.com/uds-psl/MPCTT) ⭐ 129 | 🐛 0 | 🌐 Rocq Prover | 📅 2026-08-11 - Book covering topics in computational logic using Coq, including foundations, canonical case studies, and practical programming.
-* [Hydras & Co.](https://github.com/coq-community/hydra-battles) ⭐ 81 | 🐛 13 | 🌐 Coq | 📅 2025-01-22 - Continuously in-progress book and library on Kirby and Paris' hydra battles and other entertaining formalized mathematics in Coq, including a proof of the Gödel-Rosser first incompleteness theorem.
+* [Modeling and Proving in Computational Type Theory](https://github.com/uds-psl/MPCTT) ⭐ 131 | 🐛 0 | 🌐 Rocq Prover | 📅 2026-08-11 - Book covering topics in computational logic using Coq, including foundations, canonical case studies, and practical programming.
+* [Hydras & Co.](https://github.com/coq-community/hydra-battles) ⭐ 82 | 🐛 13 | 🌐 Coq | 📅 2025-01-22 - Continuously in-progress book and library on Kirby and Paris' hydra battles and other entertaining formalized mathematics in Coq, including a proof of the Gödel-Rosser first incompleteness theorem.
 * [Coq'Art](https://www.labri.fr/perso/casteran/CoqArt/) - The first book dedicated to Coq.
 * [Software Foundations](https://softwarefoundations.cis.upenn.edu) - Series of Coq-based textbooks on logic, functional programming, and foundations of programming languages, aimed at being accessible to beginners.
   * [Volume 1: Logical Foundations](https://softwarefoundations.cis.upenn.edu/lf-current/index.html) - Introduction to functional programming, basic concepts of logic, and computer-assisted theorem proving.
@@ -292,4 +292,4 @@ Contributions welcome! Read the [contribution guidelines](https://github.com/coq
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2027-01-01._
